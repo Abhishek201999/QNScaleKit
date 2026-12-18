@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workspace
+   version = "1.0">
+   <FileRef
+      location = "group:QNScaleKitExample/QNScaleKitExample.xcodeproj">
+   </FileRef>
+   <FileRef
+      location = "group:QNScaleKit/QNScaleKit.xcodeproj">
+   </FileRef>
+   <FileRef
+      location = "group:QNScaleCore/QNScaleCore.xcodeproj">
+   </FileRef>
+   <FileRef
+      location = "group:QNScaleProtocol/QNScaleProtocol.xcodeproj">
+   </FileRef>
+   <FileRef
+      location = "group:QNScaleBluetooth/QNScaleBluetooth.xcodeproj">
+   </FileRef>
+   <FileRef
+      location = "group:QNScaleCommon/QNScaleCommon.xcodeproj">
+   </FileRef>
+</Workspace>
